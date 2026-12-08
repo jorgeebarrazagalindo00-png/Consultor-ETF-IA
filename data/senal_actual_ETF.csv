@@ -1,6 +1,6 @@
 Ticker,Date,Señal,Confianza_modelo_%,Prob_BUY_%,Prob_HOLD_%,Prob_SELL_%,Nivel_de_riesgo,Justificacion
-QQQ,2026-11-27,HOLD,65.7,30.0,65.7,4.3,Alto,"RSI_14=48.8, MACD=-18.797 vs señal=-17.867, Sentiment=0.00, volatilidad en percentil 99% de su propio historial."
-IWM,2026-11-27,HOLD,70.0,23.7,70.0,6.3,Alto,"RSI_14=50.1, MACD=-3.095 vs señal=-2.845, Sentiment=0.00, volatilidad en percentil 93% de su propio historial."
-SPY,2026-11-27,HOLD,63.0,29.7,63.0,7.3,Alto,"RSI_14=47.7, MACD=-11.951 vs señal=-10.389, Sentiment=0.00, volatilidad en percentil 98% de su propio historial."
-GLD,2026-11-27,BUY,90.7,90.7,7.7,1.7,Alto,"RSI_14=29.2, MACD=-12.426 vs señal=-10.258, Sentiment=0.00, volatilidad en percentil 97% de su propio historial."
-TLT,2026-11-27,HOLD,81.7,7.3,81.7,11.0,Medio,"RSI_14=45.3, MACD=0.326 vs señal=0.246, Sentiment=0.00, volatilidad en percentil 35% de su propio historial."
+SPY,2026-11-30,SELL,66.0,22.0,12.0,66.0,Alto,"RSI_14=42.8, MACD=-10.678 vs señal=-10.447, Sentiment=0.00, volatilidad en percentil 98% de su propio historial."
+IWM,2026-11-30,HOLD,79.3,16.7,79.3,4.0,Alto,"RSI_14=41.2, MACD=-2.607 vs señal=-2.798, Sentiment=0.00, volatilidad en percentil 92% de su propio historial."
+GLD,2026-11-30,BUY,97.3,97.3,2.0,0.7,Alto,"RSI_14=22.7, MACD=-12.176 vs señal=-10.641, Sentiment=0.00, volatilidad en percentil 96% de su propio historial."
+QQQ,2026-11-30,SELL,67.7,17.7,14.7,67.7,Alto,"RSI_14=44.5, MACD=-16.958 vs señal=-17.685, Sentiment=0.00, volatilidad en percentil 98% de su propio historial."
+TLT,2026-11-30,HOLD,91.3,4.7,91.3,4.0,Medio,"RSI_14=46.8, MACD=0.337 vs señal=0.264, Sentiment=0.00, volatilidad en percentil 34% de su propio historial."
