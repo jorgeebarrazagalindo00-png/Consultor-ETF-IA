@@ -1,6 +1,6 @@
 Ticker,Date,Señal,Confianza_modelo_%,Prob_BUY_%,Prob_HOLD_%,Prob_SELL_%,Nivel_de_riesgo,Justificacion
 QQQ,2026-12-07,SELL,96.7,2.3,1.0,96.7,Alto,"RSI_14=45.4, MACD=-10.495 vs señal=-13.292, Sentiment=0.00, volatilidad en percentil 97% de su propio historial."
-IWM,2026-12-07,SELL,84.0,11.7,4.3,84.0,Alto,"RSI_14=48.3, MACD=-0.826 vs señal=-1.642, Sentiment=0.00, volatilidad en percentil 81% de su propio historial."
-GLD,2026-12-07,SELL,85.0,4.7,10.3,85.0,Alto,"RSI_14=45.8, MACD=-7.426 vs señal=-9.766, Sentiment=0.00, volatilidad en percentil 95% de su propio historial."
-SPY,2026-12-07,SELL,94.7,3.7,1.7,94.7,Alto,"RSI_14=42.7, MACD=-6.846 vs señal=-8.197, Sentiment=0.00, volatilidad en percentil 93% de su propio historial."
-TLT,2026-12-07,BUY,87.3,87.3,10.3,2.3,Medio,"RSI_14=61.7, MACD=0.092 vs señal=0.164, Sentiment=0.00, volatilidad en percentil 41% de su propio historial."
+IWM,2026-12-07,SELL,84.0,12.3,3.7,84.0,Alto,"RSI_14=48.3, MACD=-0.826 vs señal=-1.642, Sentiment=0.00, volatilidad en percentil 81% de su propio historial."
+GLD,2026-12-07,SELL,84.7,4.7,10.7,84.7,Alto,"RSI_14=45.8, MACD=-7.426 vs señal=-9.766, Sentiment=0.00, volatilidad en percentil 95% de su propio historial."
+SPY,2026-12-07,SELL,93.7,4.3,2.0,93.7,Alto,"RSI_14=42.7, MACD=-6.846 vs señal=-8.197, Sentiment=0.00, volatilidad en percentil 93% de su propio historial."
+TLT,2026-12-07,BUY,88.0,88.0,9.7,2.3,Medio,"RSI_14=61.7, MACD=0.092 vs señal=0.164, Sentiment=0.00, volatilidad en percentil 41% de su propio historial."
